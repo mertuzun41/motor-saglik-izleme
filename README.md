@@ -1,3 +1,5 @@
+**Türkçe** | [English](README.en.md)
+
 # Kestirimci Motor Sağlık İzleme Sistemi
 
 ESP32-S3 tabanlı kartla motor hızı, akım, açısal hareket ve sıcaklık verilerini izleyen; motoru PWM ile kontrol eden ve ölçümleri yerel web arayüzüne aktaran prototip.
