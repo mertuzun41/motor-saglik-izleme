@@ -68,7 +68,7 @@ Portfolyoda yer alan örnek çalışma noktası:
 
 | Parametre | Değer |
 |---|---:|
-| PWM | 200 / 255 |
+| PWM | 255 / 255 (tam güç) |
 | Hız | Yaklaşık 625 RPM |
 | Akım | Yaklaşık 165 mA |
 | Yalpalama göstergesi | Yaklaşık 1,4 °/s |
@@ -109,5 +109,5 @@ Sistem mimarisini, bileşen seçimini, şematik ve PCB tasarımını gerçekleş
 ### Web Arayüzü
 ![Web arayüzü](motor_web.png)
 
-[Mert Uzun - Proje Portfolyosu](https://github.com/mertuzun41/Projeler) | [LinkedIn](https://www.linkedin.com/in/mert-uzun-b74459308)
+[Mert Uzun - Proje Portfolyosu](https://github.com/mertuzun41/Projeler) | [LinkedIn](https://www.linkedin.com/in/mertuzun41/)
 

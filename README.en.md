@@ -68,7 +68,7 @@ Example operating point included in the portfolio:
 
 | Parameter | Value |
 |---|---:|
-| PWM | 200 / 255 |
+| PWM | 255 / 255 (full power) |
 | Speed | Approximately 625 RPM |
 | Current | Approximately 165 mA |
 | Wobble indicator | Approximately 1.4 °/s |
@@ -109,4 +109,4 @@ I developed the system architecture, selected the components, and designed the s
 ### Web Interface
 ![Web interface](motor_web.png)
 
-[Mert Uzun - Project Portfolio](https://github.com/mertuzun41/Projeler/blob/main/README.en.md) | [LinkedIn](https://www.linkedin.com/in/mert-uzun-b74459308)
+[Mert Uzun - Project Portfolio](https://github.com/mertuzun41/Projeler/blob/main/README.en.md) | [LinkedIn](https://www.linkedin.com/in/mertuzun41/)
